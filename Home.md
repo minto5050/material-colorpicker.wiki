@@ -11,12 +11,13 @@ A simple, minimalistic and beautiful color picker for Android 4.1+ devices.The l
 ![Portrait Dialog](http://geekninja.co.in/Screenshot_2015-11-30-08-35-55.png)
 Design inspired from [Dribble](https://dribbble.com/shots/1858968-Material-Design-colorpicker?list=following&offset=4) by Lucas Bonomi
 # Usage
-` ColorPicker cp= new ColorPicker(DrawActivity.this, 255, 255, 255);
-  cp.setCallbackListener(new ColorPicker.Callback() {
-            @Override
-            public void onSet(int color) {
-               // Do whatever you want with the color`
-
-                cp.dismiss();
-            }
-        });`
+```
+ColorPicker cp= new ColorPicker(context, 255, 255, 255);
+cp.setCallbackListener(new ColorPicker.Callback() {
+@Override
+public void onSet(int color) {
+// Do whatever you want with the color
+cp.dismiss();
+}
+});
+```
